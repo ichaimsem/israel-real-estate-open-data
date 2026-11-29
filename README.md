@@ -1,7 +1,7 @@
 # Israel real estate open data
 
 Open data from [Semerenko Group](https://semerenkogroup.com), an English-speaking real estate brokerage and data publisher
-for Israel. Licence: [CC BY 4.0](LICENSE). Built automatically from our registries on 2026-11-22; released weekly.
+for Israel. Licence: [CC BY 4.0](LICENSE). Built automatically from our registries on 2026-11-29; released weekly.
 
 | Dataset | Rows | What it is | Source |
 |---|---|---|---|
@@ -20,7 +20,7 @@ The recorded-sales file was last built on 2026-10-18. Its source table is no lon
 
 ## How to cite
 
-Semerenko Group, *Israel real estate open data*, version 2026-11-22, https://github.com/ichaimsem/israel-real-estate-open-data, CC BY 4.0.
+Semerenko Group, *Israel real estate open data*, version 2026-11-29, https://github.com/ichaimsem/israel-real-estate-open-data, CC BY 4.0.
 Values that come from an official source stay that source's; cite it as given in `source_url`.
 
 ## How it is built
