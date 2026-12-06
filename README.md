@@ -1,11 +1,11 @@
 # Israel real estate open data
 
 Open data from [Semerenko Group](https://semerenkogroup.com), an English-speaking real estate brokerage and data publisher
-for Israel. Licence: [CC BY 4.0](LICENSE). Built automatically from our registries on 2026-11-29; released weekly.
+for Israel. Licence: [CC BY 4.0](LICENSE). Built automatically from our registries on 2026-12-06; released weekly.
 
 | Dataset | Rows | What it is | Source |
 |---|---|---|---|
-| `data/glossary/hebrew-real-estate-terms.csv` | 96 | Hebrew and technical real estate terms with English definitions | our glossary pages |
+| `data/glossary/hebrew-real-estate-terms.csv` | 28 | Hebrew and technical real estate terms with English definitions | our glossary pages |
 | `data/places/cities.csv` | 218 | Cities and settlements: official code, Hebrew and English names, aliases, region, our market page | data.gov.il `citiesandsettelments` (Population and Immigration Authority, licence other-open) |
 | `data/places/regions.csv` | 25 | Regions (nafot) | same dataset |
 | `data/places/neighborhoods.csv` | 1458 | Neighbourhoods as used on our site, linked to the official city code | Semerenko Group taxonomy, not an official list |
@@ -20,7 +20,7 @@ The recorded-sales file was last built on 2026-10-18. Its source table is no lon
 
 ## How to cite
 
-Semerenko Group, *Israel real estate open data*, version 2026-11-29, https://github.com/ichaimsem/israel-real-estate-open-data, CC BY 4.0.
+Semerenko Group, *Israel real estate open data*, version 2026-12-06, https://github.com/ichaimsem/israel-real-estate-open-data, CC BY 4.0.
 Values that come from an official source stay that source's; cite it as given in `source_url`.
 
 ## How it is built
